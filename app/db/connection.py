@@ -1,5 +1,4 @@
 from sqlalchemy import create_engine
-from app.config import DATABASE_URL
+from settings import database_url
 
-
-db = create_engine(DATABASE_URL)
+db = create_engine(database_url)
